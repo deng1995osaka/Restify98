@@ -1,0 +1,3 @@
+tkinter
+pyinstaller
+pillow  # 添加 PIL 支持 
